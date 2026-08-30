@@ -1,0 +1,24 @@
+{
+  "name": "https-your-server-url-webhook",
+  "version": "1.0.0",
+  "description": "Webhook receiver that forwards incoming text to Telegram.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "webhook",
+    "telegram",
+    "nodejs",
+    "https"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
